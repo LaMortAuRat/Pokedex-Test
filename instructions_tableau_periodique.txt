@@ -1,0 +1,72 @@
+
+Tableau périodique interactif – Instructions complètes + notions JS
+
+1. But du projet
+Créer un tableau périodique des éléments entièrement interactif en HTML/CSS/JS pur.
+Le tableau doit afficher tous les éléments chimiques avec leurs infos, permettre la recherche, filtrage, changement de thème et affichage détaillé au clic.
+
+------------------------------------------------------------
+2. Fonctionnalités principales
+------------------------------------------------------------
+1. Affichage initial
+   - Charger la liste des éléments depuis un fichier JSON (ex : elements.json) et générer dynamiquement les cases HTML correspondantes.
+   - Chaque case doit afficher au minimum : numéro atomique, symbole, nom abrégé.
+
+2. Interaction au clic
+   - Lorsqu’un élément est cliqué → afficher ses infos détaillées (masse atomique, type, configuration électronique, etc.) dans une zone d’infos.
+
+3. Survol
+   - Survoler un élément met en évidence (highlight) :
+     - Le groupe (colonne)
+     - La période (ligne)
+
+4. Recherche
+   - Barre de recherche permettant de filtrer par nom, symbole ou numéro atomique.
+
+5. Filtrage
+   - Boutons pour filtrer par catégorie (Métaux, Non-métaux, Gaz nobles, etc.).
+
+6. Changement de thème
+   - Bouton toggle clair/sombre avec sauvegarde dans localStorage.
+
+7. Bonus
+   - Mode quiz : demander de trouver un élément.
+   - Animation d’apparition.
+   - Tri dynamique.
+
+------------------------------------------------------------
+3. Notions JS à utiliser
+------------------------------------------------------------
+
+Base du DOM :
+- document.querySelector / document.getElementById → https://www.youtube.com/watch?v=4lKZ6LriPOk
+- element.addEventListener → écouter clic, survol, etc.
+- element.textContent et element.innerHTML
+- element.classList.add/remove/toggle
+
+Création dynamique :
+- document.createElement pour créer les cases.
+- parent.appendChild ou parent.append pour insérer.
+- Boucles for / forEach pour générer les éléments.
+
+Gestion des données :
+- Objets et tableaux → https://www.youtube.com/watch?v=9h40L0foG3M
+- JSON : structure de données, utilisation de fetch() pour le charger.
+- Array.filter() pour filtrer.
+- Array.find() pour rechercher un élément précis.
+
+Événements :
+- click, mouseover, input (pour la recherche).
+- Délégation d’événements si besoin (parent.addEventListener).
+
+LocalStorage :
+- localStorage.setItem / localStorage.getItem
+- Sauvegarde du thème choisi.
+
+CSS dynamique avec JS :
+- Changer des classes pour modifier le style.
+- Ajouter un mode sombre/claire.
+
+Bonus utiles :
+- Array.sort() pour trier.
+- Template literals `...${variable}...` pour créer du HTML facilement.

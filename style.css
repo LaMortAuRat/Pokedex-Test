@@ -1,0 +1,33 @@
+main {
+  margin: 0 auto;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+#searchPokemon {
+  padding: 0.3rem 1rem;
+  color: black;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+#searchButton {
+  padding: 0.3rem 1rem;
+  color: black;
+  font-weight: 500;
+  font-size: 1.2rem;
+  background-color: white;
+  border: solid 0.05rem black;
+  border-radius: 0.2rem;
+}
+
+#searchButton:active {
+  background-color: rgb(231, 231, 231);
+}
+
+#pokemonSprite {
+  height: 10rem;
+  width: 10rem;
+}
